@@ -1,0 +1,26 @@
+{
+  "name": "مصاريفي — بشار",
+  "short_name": "مصاريف بشار",
+  "description": "التطبيق الخاص بـ بشار لتسجيل المصاريف والمستلمات بالدينار العراقي والدولار",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0f1a",
+  "theme_color": "#101827",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
